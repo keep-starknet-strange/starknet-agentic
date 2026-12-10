@@ -120,7 +120,7 @@ importers:
     dependencies:
       starknet:
         specifier: 'catalog:'
-        version: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+        version: 10.8.0(typescript@6.0.3)(zod@4.6.7)
 
   examples/crosschain-demo:
     dependencies:
@@ -138,7 +138,7 @@ importers:
         version: 6.17.0
       starknet:
         specifier: 'catalog:'
-        version: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+        version: 10.8.0(typescript@6.0.3)(zod@4.6.7)
     devDependencies:
       tsx:
         specifier: 'catalog:'
@@ -154,7 +154,7 @@ importers:
     dependencies:
       '@avnu/avnu-sdk':
         specifier: ^4.2.0
-        version: 4.2.0(ethers@6.17.0)(starknet@10.8.0(typescript@6.0.3)(zod@4.6.5))
+        version: 4.2.0(ethers@6.17.0)(starknet@10.8.0(typescript@6.0.3)(zod@4.6.7))
       '@starknetfoundation/starknet-agentic-shared':
         specifier: workspace:*
         version: link:../../packages/shared
@@ -163,7 +163,7 @@ importers:
         version: 18.0.4
       starknet:
         specifier: 'catalog:'
-        version: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+        version: 10.8.0(typescript@6.0.3)(zod@4.6.7)
     devDependencies:
       tsx:
         specifier: 'catalog:'
@@ -182,7 +182,7 @@ importers:
         version: 18.0.4
       starknet:
         specifier: 'catalog:'
-        version: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+        version: 10.8.0(typescript@6.0.3)(zod@4.6.7)
     devDependencies:
       tsx:
         specifier: 'catalog:'
@@ -198,7 +198,7 @@ importers:
     dependencies:
       '@modelcontextprotocol/sdk':
         specifier: 'catalog:'
-        version: 1.31.0(zod@4.6.5)
+        version: 1.31.0(zod@4.6.7)
       '@starknetfoundation/starknet-agentic-shared':
         specifier: workspace:*
         version: link:../../packages/shared
@@ -207,7 +207,7 @@ importers:
         version: 18.0.4
       starknet:
         specifier: 'catalog:'
-        version: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+        version: 10.8.0(typescript@6.0.3)(zod@4.6.7)
     devDependencies:
       tsx:
         specifier: 'catalog:'
@@ -223,7 +223,7 @@ importers:
         version: 18.0.4
       starknet:
         specifier: 'catalog:'
-        version: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+        version: 10.8.0(typescript@6.0.3)(zod@4.6.7)
 
   examples/onboard-agent:
     dependencies:
@@ -238,7 +238,7 @@ importers:
         version: 18.0.4
       starknet:
         specifier: 'catalog:'
-        version: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+        version: 10.8.0(typescript@6.0.3)(zod@4.6.7)
     devDependencies:
       tsx:
         specifier: 'catalog:'
@@ -276,7 +276,7 @@ importers:
         version: 18.0.4
       starkzap:
         specifier: ^4.0.0
-        version: 4.0.0(@avnu/avnu-sdk@4.2.0(ethers@6.17.0)(starknet@10.8.0(typescript@6.0.3)(zod@4.6.5)))(ethers@6.17.0)(typescript@6.0.3)(zod@4.6.5)
+        version: 4.0.0(@avnu/avnu-sdk@4.2.0(ethers@6.17.0)(starknet@10.8.0(typescript@6.0.3)(zod@4.6.7)))(ethers@6.17.0)(typescript@6.0.3)(zod@4.6.7)
     devDependencies:
       tsx:
         specifier: 'catalog:'
@@ -291,8 +291,8 @@ importers:
   packages/create-starknet-agent:
     dependencies:
       cross-spawn:
-        specifier: ^7.0.6
-        version: 7.0.6
+        specifier: ^7.1.1
+        version: 7.1.2
       picocolors:
         specifier: ^1.1.1
         version: 1.1.1
@@ -345,7 +345,7 @@ importers:
     dependencies:
       starknet:
         specifier: 'catalog:'
-        version: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+        version: 10.8.0(typescript@6.0.3)(zod@4.6.7)
     devDependencies:
       '@types/node':
         specifier: 'catalog:'
@@ -392,7 +392,7 @@ importers:
     dependencies:
       starknet:
         specifier: 'catalog:'
-        version: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+        version: 10.8.0(typescript@6.0.3)(zod@4.6.7)
     devDependencies:
       tsup:
         specifier: 'catalog:'
@@ -445,7 +445,7 @@ importers:
     dependencies:
       starknet:
         specifier: 'catalog:'
-        version: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+        version: 10.8.0(typescript@6.0.3)(zod@4.6.7)
     devDependencies:
       '@starknetfoundation/starknet-agentic-shared':
         specifier: workspace:*
@@ -577,6 +577,9 @@ importers:
         version: 8.70.1(eslint@10.11.0(jiti@2.7.0))(typescript@6.0.3)
 
 packages:
+
+  '@adraffy/ens-normalize.ts@1.0.1':
+    resolution: {integrity: sha512-7wvZTCkt4A/beL2KqvUVBftZvyugvqANY74YFkTOLwX4JtsgIBOMGogItvGrd+yOg2ctDkvrZ6+HV0WtsZ6Q9g==}
 
   '@adraffy/ens-normalize@1.11.1':
     resolution: {integrity: sha512-nhCBV3quEgesuf7c7KYfperqSS14T8bYuvJ8PcLJp6znkZpFc0AuW4qBtr8eKVyPPe/8RSr7sglCWPU5eaxwKQ==}
@@ -1262,12 +1265,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@noble/ciphers@2.2.0':
-    resolution: {integrity: sha512-Z6pjIZ/8IJcCGzb2S/0Px5J81yij85xASuk1teLNeg75bfT07MV3a/O2Mtn1I2se43k3lkVEcFaR10N4cgQcZA==}
-    engines: {node: '>= 20.19.0'}
-
-  '@noble/ciphers@2.4.0':
-    resolution: {integrity: sha512-AnjFn0Jv92laAkvMrghlFZq4qQCIN/4DxFV/eooqtC2YTjB7kBeLMS2T9KJX4Dn+ZVXLOwK0lSgqDtx9gvxtiw==}
+  '@noble/ciphers@2.5.0':
+    resolution: {integrity: sha512-8GB6VZwFrAex77/Mu3UBHhoTKxod8lc0yXxoGyhhyp9uXDLBVE4LoIQCJyOcQInmU7s7GcT0jqa3Vm7aTu7Xww==}
     engines: {node: '>= 20.19.0'}
 
   '@noble/curves@1.2.0':
@@ -1281,12 +1280,8 @@ packages:
     resolution: {integrity: sha512-gbKGcRUYIjA3/zCCNaWDciTMFI0dCkvou3TL8Zmy5Nc7sJ47a0jtOeZoTaMxkuqRo9cRhjOdZJXegxYE5FN/xw==}
     engines: {node: ^14.21.3 || >=16}
 
-  '@noble/curves@2.2.0':
-    resolution: {integrity: sha512-T/BoHgFXirb0ENSPBquzX0rcjXeM6Lo892a2jlYJkqk83LqZx0l1Of7DzlKJ6jkpvMrkHSnAcgb5JegL8SeIkQ==}
-    engines: {node: '>= 20.19.0'}
-
-  '@noble/curves@2.4.0':
-    resolution: {integrity: sha512-P4/62zrgfH33CneE3Dn4WhJVA22YUU0eR51wKIan4NVRvwsA0YnPTwWGpNbpuacSujmSFLvyzpyuR30+fbq2Ew==}
+  '@noble/curves@2.5.0':
+    resolution: {integrity: sha512-5PmvPl+TYtKIANX9oGbLxmwjRI2LDwO4jtu5KdHZxm+jVKpRcs8BGlBj3kZjIPkYnVMyEzEzdSXHtsuhcMuidQ==}
     engines: {node: '>= 20.19.0'}
 
   '@noble/hashes@1.3.2':
@@ -1305,16 +1300,12 @@ packages:
     resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
     engines: {node: ^14.21.3 || >=16}
 
-  '@noble/hashes@2.2.0':
-    resolution: {integrity: sha512-IYqDGiTXab6FniAgnSdZwgWbomxpy9FtYvLKs7wCUs2a8RkITG+DFGO1DM9cr+E3/RgADRpFjrKVaJ1z6sjtEg==}
+  '@noble/hashes@2.5.0':
+    resolution: {integrity: sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==}
     engines: {node: '>= 20.19.0'}
 
-  '@noble/hashes@2.4.0':
-    resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
-    engines: {node: '>= 20.19.0'}
-
-  '@noble/post-quantum@0.6.1':
-    resolution: {integrity: sha512-+pormrDZwjRw05U8ADK4JpHejo87+gBd+muRBB/ozztH5yhDLMDF4jHQWN3NQQAsu1zBNPWTG0ZwVI0CR29H0A==}
+  '@noble/post-quantum@0.8.0':
+    resolution: {integrity: sha512-9ce7fJde2iItyW7zUS4GH3d3xhOshmLs9+a7Lv1nKyNELuLs0ylq9+wT6ASuERGjac0wH0MqaNlMcCAJRDYAtw==}
     engines: {node: '>= 20.19.0'}
 
   '@oxc-project/types@0.151.0':
@@ -1564,20 +1555,20 @@ packages:
   '@scure/base@1.2.6':
     resolution: {integrity: sha512-g/nm5FgUa//MCj1gV09zTJTaM6KBAHqLN907YVQqf7zC49+DcO4B1so4ZX07Ef10Twr6nuqYEH9GEggFXA4Fmg==}
 
-  '@scure/base@2.4.0':
-    resolution: {integrity: sha512-thZ1TuJwFwBblOhgsjDKvvGirBxNp+wSvY/DR6tJBJOTDhdAAcHJ8Vbr2eFnqaxeca4+t0i9KBf+uHYGWwZORg==}
+  '@scure/base@2.5.1':
+    resolution: {integrity: sha512-pi38Cjk4fPUzffos11L3gf7w5WQMcY1PUG96T7FNb7OOdUxpvJaKg/SCSU/O8xaDqoJdcfDj1w3bz75wYW6fqQ==}
 
   '@scure/bip32@1.7.0':
     resolution: {integrity: sha512-E4FFX/N3f4B80AKWp5dP6ow+flD1LQZo/w8UnLGYZO674jS6YnYeepycOOksv+vLPSpgN35wgKgy+ybfTb2SMw==}
 
-  '@scure/bip32@2.4.0':
-    resolution: {integrity: sha512-i3DS0CptAocyvqE4n3SUkpzeQK4vJMFwWLofTwRiiKo2aWojBOfyMCgfKw9HVpO6fSY5AK86sHS/Uzn8kK9Few==}
+  '@scure/bip32@2.5.0':
+    resolution: {integrity: sha512-ZdQ3fO9XtSEu1iyJLMAmR3r0Io7UYqIXrOod+SJnlYqtTaWNXqcuVOFanSIGXQ5C6a8ZjkunHWu8be5X7eAElg==}
 
   '@scure/bip39@1.6.0':
     resolution: {integrity: sha512-+lF0BbLiJNwVlev4eKelw1WWLaiKXw7sSl8T6FvBlWkdX+94aGJ4o8XjUdlyhTCjd8c+B3KT3JfS8P0bLRNU6A==}
 
-  '@scure/bip39@2.4.0':
-    resolution: {integrity: sha512-82dxFbZUYboyOf0AXiydsQrFQ5Q4h9mX+O2UkE91ROYmsc0BKMGZLwDmy96Jpa2+vrtoxomjUhy1RPIgH/r2nA==}
+  '@scure/bip39@2.5.0':
+    resolution: {integrity: sha512-xkr8ksnPEvrofXL/xO/hPejbGKQgWY7+trEyCOdV7ZcY+mZFbTHCgZEcEaRg73gU8UXXl1NxAlNRKwalsksLnA==}
 
   '@scure/starknet@1.1.0':
     resolution: {integrity: sha512-83g3M6Ix2qRsPN4wqLDqiRZ2GBNbjVWfboJE/9UjfG+MHr6oDSu/CWgy8hsBSJejr09DkkL+l0Ze4KVrlCIdtQ==}
@@ -2162,6 +2153,10 @@ packages:
 
   cross-spawn@7.0.6:
     resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+    engines: {node: '>= 8'}
+
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   cssesc@3.0.0:
@@ -3375,11 +3370,14 @@ packages:
       typescript:
         optional: true
 
-  ox@1.8.5:
-    resolution: {integrity: sha512-DPxDbU+6ut8z1OSbtyvSFqqkGAyUXX3C9aeeqhi2AAklEQzGR2Z16fM6uoAVRHKdAUzsw5FdsbJszMXWyrTwFg==}
+  ox@1.10.1:
+    resolution: {integrity: sha512-l29ffG5zPraF5Exl+sTAa6ITWVQR+yeBhu1Bx7olupyQzec6/MwzW0pr16ALJJkkmRcv2FfWpznLC0+7mwyFug==}
     peerDependencies:
-      typescript: '>=5.4.0'
+      fastslhdsa: ^0.1.0
+      typescript: '>=5.7.0'
     peerDependenciesMeta:
+      fastslhdsa:
+        optional: true
       typescript:
         optional: true
 
@@ -4204,10 +4202,15 @@ packages:
   zod@4.6.5:
     resolution: {integrity: sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q==}
 
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
+
   zwitch@2.0.4:
     resolution: {integrity: sha512-bXE4cR/kVZhKZX/RjPEflHaKVhUVl85noU3v6b8apfQEc1x4A+zBxjZ4lN8LqGd6WZ3dl98pY4o717VFmoPp+A==}
 
 snapshots:
+
+  '@adraffy/ens-normalize.ts@1.0.1': {}
 
   '@adraffy/ens-normalize@1.11.1': {}
 
@@ -4220,6 +4223,15 @@ snapshots:
       moment: 2.30.1
       qs: 6.16.0
       starknet: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+      zod: 4.6.5
+
+  '@avnu/avnu-sdk@4.2.0(ethers@6.17.0)(starknet@10.8.0(typescript@6.0.3)(zod@4.6.7))':
+    dependencies:
+      dayjs: 1.11.21
+      ethers: 6.17.0
+      moment: 2.30.1
+      qs: 6.16.0
+      starknet: 10.8.0(typescript@6.0.3)(zod@4.6.7)
       zod: 4.6.5
 
   '@babel/code-frame@7.29.0':
@@ -4811,6 +4823,28 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@modelcontextprotocol/sdk@1.31.0(zod@4.6.7)':
+    dependencies:
+      '@hono/node-server': 2.1.3(hono@4.13.13)
+      ajv: 8.18.0
+      ajv-formats: 3.0.1(ajv@8.18.0)
+      content-type: 1.0.5
+      cors: 2.8.6
+      cross-spawn: 7.0.6
+      eventsource: 3.0.7
+      eventsource-parser: 3.1.1
+      express: 5.2.1
+      express-rate-limit: 8.3.0(express@5.2.1)
+      hono: 4.13.13
+      jose: 6.2.12
+      json-schema-typed: 8.0.2
+      pkce-challenge: 5.0.1
+      raw-body: 3.0.2
+      zod: 4.6.7
+      zod-to-json-schema: 3.25.2(zod@4.6.7)
+    transitivePeerDependencies:
+      - supports-color
+
   '@next/env@16.3.6': {}
 
   '@next/mdx@16.3.6(@mdx-js/loader@3.1.1)(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0))':
@@ -4844,9 +4878,7 @@ snapshots:
   '@next/swc-win32-x64-msvc@16.3.6':
     optional: true
 
-  '@noble/ciphers@2.2.0': {}
-
-  '@noble/ciphers@2.4.0': {}
+  '@noble/ciphers@2.5.0': {}
 
   '@noble/curves@1.2.0':
     dependencies:
@@ -4860,13 +4892,9 @@ snapshots:
     dependencies:
       '@noble/hashes': 1.8.0
 
-  '@noble/curves@2.2.0':
+  '@noble/curves@2.5.0':
     dependencies:
-      '@noble/hashes': 2.2.0
-
-  '@noble/curves@2.4.0':
-    dependencies:
-      '@noble/hashes': 2.4.0
+      '@noble/hashes': 2.5.0
 
   '@noble/hashes@1.3.2': {}
 
@@ -4876,15 +4904,12 @@ snapshots:
 
   '@noble/hashes@1.8.0': {}
 
-  '@noble/hashes@2.2.0': {}
+  '@noble/hashes@2.5.0': {}
 
-  '@noble/hashes@2.4.0': {}
-
-  '@noble/post-quantum@0.6.1':
+  '@noble/post-quantum@0.8.0':
     dependencies:
-      '@noble/ciphers': 2.2.0
-      '@noble/curves': 2.2.0
-      '@noble/hashes': 2.2.0
+      '@noble/curves': 2.5.0
+      '@noble/hashes': 2.5.0
 
   '@oxc-project/types@0.151.0': {}
 
@@ -5014,7 +5039,7 @@ snapshots:
 
   '@scure/base@1.2.6': {}
 
-  '@scure/base@2.4.0': {}
+  '@scure/base@2.5.1': {}
 
   '@scure/bip32@1.7.0':
     dependencies:
@@ -5022,20 +5047,20 @@ snapshots:
       '@noble/hashes': 1.8.0
       '@scure/base': 1.2.6
 
-  '@scure/bip32@2.4.0':
+  '@scure/bip32@2.5.0':
     dependencies:
-      '@noble/curves': 2.4.0
-      '@noble/hashes': 2.4.0
-      '@scure/base': 2.4.0
+      '@noble/curves': 2.5.0
+      '@noble/hashes': 2.5.0
+      '@scure/base': 2.5.1
 
   '@scure/bip39@1.6.0':
     dependencies:
       '@noble/hashes': 1.8.0
       '@scure/base': 1.2.6
 
-  '@scure/bip39@2.4.0':
+  '@scure/bip39@2.5.0':
     dependencies:
-      '@noble/hashes': 2.4.0
+      '@noble/hashes': 2.5.0
 
   '@scure/starknet@1.1.0':
     dependencies:
@@ -5092,13 +5117,24 @@ snapshots:
       - typescript
       - zod
 
+  '@starknet-io/get-starknet-wallet-standard@5.0.0(typescript@6.0.3)(zod@4.6.7)':
+    dependencies:
+      '@starknet-io/types-js': 0.7.10
+      '@wallet-standard/base': 1.1.1
+      '@wallet-standard/features': 1.1.1
+      ox: 0.4.4(typescript@6.0.3)(zod@4.6.7)
+    transitivePeerDependencies:
+      - typescript
+      - zod
+
   '@starknet-io/get-starknet-wallet-standard@6.0.6(typescript@6.0.3)':
     dependencies:
       '@starknet-io/types-js': 0.10.4
       '@wallet-standard/base': 1.1.1
       '@wallet-standard/features': 1.1.1
-      ox: 1.8.5(typescript@6.0.3)
+      ox: 1.10.1(typescript@6.0.3)
     transitivePeerDependencies:
+      - fastslhdsa
       - typescript
 
   '@starknet-io/types-js@0.10.2': {}
@@ -5393,6 +5429,11 @@ snapshots:
       typescript: 6.0.3
       zod: 4.6.5
 
+  abitype@1.3.0(typescript@6.0.3)(zod@4.6.7):
+    optionalDependencies:
+      typescript: 6.0.3
+      zod: 4.6.7
+
   accepts@2.0.0:
     dependencies:
       mime-types: 3.0.2
@@ -5635,6 +5676,12 @@ snapshots:
       vary: 1.1.2
 
   cross-spawn@7.0.6:
+    dependencies:
+      path-key: 3.1.1
+      shebang-command: 2.0.0
+      which: 2.0.2
+
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -5922,7 +5969,7 @@ snapshots:
       '@humanwhocodes/retry': 0.4.3
       '@types/estree': 1.0.9
       ajv: 6.14.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3
       escape-string-regexp: 4.0.0
       eslint-scope: 9.1.2
@@ -7295,18 +7342,32 @@ snapshots:
     transitivePeerDependencies:
       - zod
 
-  ox@1.8.5(typescript@6.0.3):
+  ox@0.4.4(typescript@6.0.3)(zod@4.6.7):
     dependencies:
       '@adraffy/ens-normalize': 1.11.1
-      '@noble/ciphers': 2.4.0
-      '@noble/curves': 2.4.0
-      '@noble/hashes': 2.4.0
-      '@noble/post-quantum': 0.6.1
-      '@scure/bip32': 2.4.0
-      '@scure/bip39': 2.4.0
-      abitype: 1.3.0(typescript@6.0.3)(zod@4.6.5)
+      '@noble/curves': 1.9.7
+      '@noble/hashes': 1.8.0
+      '@scure/bip32': 1.7.0
+      '@scure/bip39': 1.6.0
+      abitype: 1.3.0(typescript@6.0.3)(zod@4.6.7)
       eventemitter3: 5.0.1
-      zod: 4.6.5
+    optionalDependencies:
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - zod
+
+  ox@1.10.1(typescript@6.0.3):
+    dependencies:
+      '@adraffy/ens-normalize.ts': 1.0.1
+      '@noble/ciphers': 2.5.0
+      '@noble/curves': 2.5.0
+      '@noble/hashes': 2.5.0
+      '@noble/post-quantum': 0.8.0
+      '@scure/bip32': 2.5.0
+      '@scure/bip39': 2.5.0
+      abitype: 1.3.0(typescript@6.0.3)(zod@4.6.7)
+      eventemitter3: 5.0.1
+      zod: 4.6.7
     optionalDependencies:
       typescript: 6.0.3
 
@@ -7810,17 +7871,38 @@ snapshots:
       abi-wan-kanabi: 2.2.4
       lossless-json: 4.3.1
     transitivePeerDependencies:
+      - fastslhdsa
       - typescript
       - zod
 
-  starkzap@4.0.0(@avnu/avnu-sdk@4.2.0(ethers@6.17.0)(starknet@10.8.0(typescript@6.0.3)(zod@4.6.5)))(ethers@6.17.0)(typescript@6.0.3)(zod@4.6.5):
+  starknet@10.8.0(typescript@6.0.3)(zod@4.6.7):
+    dependencies:
+      '@noble/curves': 1.7.0
+      '@noble/hashes': 1.6.1
+      '@scure/base': 1.2.6
+      '@scure/starknet': 1.1.0
+      '@starknet-io/get-starknet-wallet-standard': 5.0.0(typescript@6.0.3)(zod@4.6.7)
+      '@starknet-io/get-starknet-wallet-standard-v6': '@starknet-io/get-starknet-wallet-standard@6.0.6(typescript@6.0.3)'
+      '@starknet-io/starknet-types-0101': '@starknet-io/types-js@0.10.2'
+      '@starknet-io/starknet-types-0103': '@starknet-io/types-js@0.10.3'
+      '@starknet-io/starknet-types-0104': '@starknet-io/types-js@0.10.4'
+      '@starknet-io/starknet-types-09': '@starknet-io/types-js@0.9.2'
+      abi-wan-kanabi: 2.2.4
+      lossless-json: 4.3.1
+    transitivePeerDependencies:
+      - fastslhdsa
+      - typescript
+      - zod
+
+  starkzap@4.0.0(@avnu/avnu-sdk@4.2.0(ethers@6.17.0)(starknet@10.8.0(typescript@6.0.3)(zod@4.6.7)))(ethers@6.17.0)(typescript@6.0.3)(zod@4.6.7):
     dependencies:
       '@starknet-io/starknet-types-0103': '@starknet-io/types-js@0.10.3'
-      starknet: 10.8.0(typescript@6.0.3)(zod@4.6.5)
+      starknet: 10.8.0(typescript@6.0.3)(zod@4.6.7)
     optionalDependencies:
-      '@avnu/avnu-sdk': 4.2.0(ethers@6.17.0)(starknet@10.8.0(typescript@6.0.3)(zod@4.6.5))
+      '@avnu/avnu-sdk': 4.2.0(ethers@6.17.0)(starknet@10.8.0(typescript@6.0.3)(zod@4.6.7))
       ethers: 6.17.0
     transitivePeerDependencies:
+      - fastslhdsa
       - typescript
       - zod
 
@@ -8255,10 +8337,16 @@ snapshots:
     dependencies:
       zod: 4.6.5
 
+  zod-to-json-schema@3.25.2(zod@4.6.7):
+    dependencies:
+      zod: 4.6.7
+
   zod-validation-error@4.0.2(zod@4.6.5):
     dependencies:
       zod: 4.6.5
 
   zod@4.6.5: {}
+
+  zod@4.6.7: {}
 
   zwitch@2.0.4: {}
