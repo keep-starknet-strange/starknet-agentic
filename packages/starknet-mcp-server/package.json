@@ -36,7 +36,7 @@
   },
   "devDependencies": {
     "@types/node": "catalog:",
-    "@vitest/coverage-v8": "5.0.2",
+    "@vitest/coverage-v8": "5.1.2",
     "tsup": "catalog:",
     "typescript": "catalog:",
     "vitest": "catalog:",
