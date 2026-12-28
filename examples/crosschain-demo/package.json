@@ -16,7 +16,7 @@
   "dependencies": {
     "@starknetfoundation/starknet-agentic-onboarding-utils": "workspace:*",
     "dotenv": "catalog:",
-    "ethers": "^6.17.0",
+    "ethers": "^6.18.0",
     "starknet": "catalog:",
     "@starknetfoundation/starknet-agentic-shared": "workspace:*"
   },
